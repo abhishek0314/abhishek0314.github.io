@@ -9,7 +9,7 @@
   <meta property="og:description" content="Atomistic modeling, machine-learning interatomic potentials and thermal transport.">
   <meta property="og:type" content="website">
   <script>document.documentElement.classList.add('js')</script>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
   <div class="progress" id="progress" aria-hidden="true"></div>
@@ -229,6 +229,106 @@
       </article>
 
       <p class="credit">Figures from A. Kumar, K. Abhikeern, A. Singh, <em>J. Appl. Phys.</em> <strong>137</strong>, 134302 (2025), <a href="https://doi.org/10.1063/5.0255653" target="_blank" rel="noopener">doi:10.1063/5.0255653</a>, used under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> license.</p>
+
+      <h3 class="hl-group">A SNAP machine-learning potential for the biphenylene network<span><em>Computational Materials Science</em> 271, 114788 (2026) · <a href="https://doi.org/10.1016/j.commatsci.2026.114788" target="_blank" rel="noopener">doi:10.1016/j.commatsci.2026.114788</a> · <a href="https://github.com/ashwani12-cmd/BPN-MLIP-Dataset-and-Models" target="_blank" rel="noopener">dataset &amp; models on GitHub</a></span></h3>
+
+      <article class="hl reveal">
+        <figure class="shot small">
+          <img src="images/snap_cell.jpg" width="1220" height="1430" loading="lazy" alt="Biphenylene network: a rectangular unit cell with four-, six- and eight-membered carbon rings, with the four inequivalent C–C bond lengths d1 to d4 marked.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Model</span>
+          <h3>A compact, data-efficient potential</h3>
+          <p>The biphenylene network (BPN) is a carbon monolayer made of four-, six- and eight-membered rings. A Spectral Neighbor Analysis Potential (SNAP) was fitted by linear regression on bispectrum descriptors, using only 104 training structures, with fitting weights and cutoff tuned by a genetic algorithm. A new bispectrum-norm check confirms that the high-temperature MD stays within the training data.</p>
+          <ul class="chips">
+            <li><b data-count="104">104</b><span>training<br>configurations</span></li>
+            <li><b data-count="63">63</b><span>independent<br>test configurations</span></li>
+            <li><b data-count="800" data-suffix=" K">800 K</b><span>MD stays inside<br>the training manifold</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl flip reveal">
+        <figure class="shot">
+          <img src="images/snap_parity.jpg" width="1400" height="1243" loading="lazy" alt="Parity plots of SNAP against DFT for the unseen test set: cohesive energy, atomic force components and stress components, all lying close to the diagonal.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Accuracy</span>
+          <h3>Near-DFT accuracy on unseen structures</h3>
+          <p>On the held-out test set, SNAP predictions of energy, forces and stresses track DFT closely, and the errors are similar to those on the training set, so there is no sign of overfitting. SNAP and DFT give identical lattice constants (a = 3.758 Å, b = 4.52 Å) and the same cohesive energy of −8.66 eV/atom.</p>
+          <ul class="chips">
+            <li><b data-count="2.42" data-dec="2">2.42</b><span>meV/atom<br>energy MAE</span></li>
+            <li><b data-count="0.179" data-dec="3">0.179</b><span>eV/Å<br>force MAE</span></li>
+            <li><b data-count="0.068" data-dec="3">0.068</b><span>GPa<br>stress MAE</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl reveal">
+        <figure class="shot">
+          <img src="images/snap_elastic.jpg" width="1400" height="1211" loading="lazy" alt="Temperature dependence from 0 to 800 K of the elastic constants C11, C22, C12 and C66, the Young's moduli along x and y, and the Poisson's ratios, with linear fits.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Mechanics</span>
+          <h3>Elastic constants and their temperature dependence</h3>
+          <p>SNAP reproduces the full in-plane elastic tensor from molecular statics, with an average error of 2.67% against DFT. Empirical potentials fail here: Tersoff and AIREBO give an unphysical, unstable shear constant C<sub>66</sub>. Linear temperature laws are reported for all four elastic constants for the first time, showing a strongly direction-dependent softening.</p>
+          <ul class="chips">
+            <li><b data-count="2.67" data-dec="2" data-suffix="%">2.67%</b><span>average error<br>vs DFT</span></li>
+            <li><b data-count="720">720</b><span>GPa Young's modulus<br>along x (0 K)</span></li>
+            <li><b data-count="605">605</b><span>GPa Young's modulus<br>along y (0 K)</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl flip reveal">
+        <figure class="shot">
+          <img src="images/snap_phonon.jpg" width="1400" height="810" loading="lazy" alt="Phonon dispersion of the biphenylene network along Gamma-X-S-Y-Gamma: SNAP (red) against DFT (dashed black), together with the Brillouin-zone path.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Phonons</span>
+          <h3>Phonon dispersion matches DFT</h3>
+          <p>The acoustic branches, which carry most of the heat, coincide almost perfectly with DFT along Γ–X–S–Y–Γ. Small deviations appear only in the optical branches, which have little effect on heat conduction. This gives DFT-level group velocities and scattering phase space for thermal transport.</p>
+          <ul class="chips">
+            <li><b>Acoustic</b><span>branches coincide<br>with DFT</span></li>
+            <li><b data-count="3" data-prefix="≈" data-suffix="%">≈3%</b><span>optical-mode blue shift<br>(1–2 THz)</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl reveal">
+        <figure class="shot small">
+          <img src="images/snap_fracture.jpg" width="1260" height="980" loading="lazy" alt="Far-field stress-strain curves of pre-cracked biphenylene sheets loaded along x and y, failing in a brittle way at about 18.4 and 27.3 GPa.">
+          <img src="images/snap_rdf.jpg" width="1270" height="1000" loading="lazy" alt="Radial distribution function of graphene from the SNAP model compared with AIREBO, with peaks at the same positions.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Fracture &amp; transferability</span>
+          <h3>Anisotropic fracture toughness, with no fracture data in training</h3>
+          <p>Crack simulations on pre-cracked sheets show brittle failure and a clear anisotropy in the stress-intensity factor, with no bond-breaking configuration in the training set. Trained on monolayer BPN only, the model also reproduces the radial distribution function of graphene and the geometry of bilayer BPN. It does not transfer to the energetics of graphene or interlayer binding, and the paper states that limit explicitly.</p>
+          <ul class="chips">
+            <li><b data-count="1.03" data-dec="2">1.03</b><span>MPa√m fracture toughness<br>(x-direction crack)</span></li>
+            <li><b data-count="1.53" data-dec="2">1.53</b><span>MPa√m fracture toughness<br>(y-direction crack)</span></li>
+            <li><b data-count="0.02" data-dec="2" data-prefix="&lt;">&lt;0.02</b><span>Å bilayer positional<br>RMSD vs DFT</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl flip reveal">
+        <figure class="shot">
+          <img src="images/snap_kappa.jpg" width="1400" height="1105" loading="lazy" alt="Lattice thermal conductivity of the biphenylene network from 300 to 800 K: kappa-xx, kappa-yy and the average on linear and log-log axes, and the anisotropy ratio kappa-xx over kappa-yy versus temperature.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Thermal transport</span>
+          <h3>Anisotropic, power-law thermal conductivity</h3>
+          <p>Green–Kubo molecular dynamics with SNAP gives a physically consistent convex decay with temperature that follows a power law, and agrees with four-phonon DFT–BTE predictions. The optimized Tersoff potential underestimates the conductivity severalfold and misses the anisotropy.</p>
+          <ul class="chips">
+            <li><b data-count="254.9" data-dec="1">254.9</b><span>W/mK κ<sub>xx</sub> at 300 K<br>(Tersoff: 49.1)</span></li>
+            <li><b data-count="145.8" data-dec="1">145.8</b><span>W/mK κ<sub>yy</sub> at 300 K<br>(Tersoff: 57.8)</span></li>
+            <li><b>T<sup>−1.00</sup></b><span>scaling of the<br>average κ</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <p class="credit">Figures from A. Kushwaha, A. Kumar, A. Singh, <em>Comput. Mater. Sci.</em> <strong>271</strong>, 114788 (2026), <a href="https://doi.org/10.1016/j.commatsci.2026.114788" target="_blank" rel="noopener">doi:10.1016/j.commatsci.2026.114788</a>.</p>
     </section>
 
     <section id="publications" class="wrap section">
@@ -248,7 +348,7 @@
           <div>
             <p class="pub-title">A SNAP potential for the biphenylene network</p>
             <p class="pub-authors">A. Kushwaha, <strong>A. Kumar</strong>, A. Singh</p>
-            <p class="pub-venue"><em>Computational Materials Science</em> 271, 114788</p>
+            <p class="pub-venue"><em>Computational Materials Science</em> 271, 114788 · <a href="https://doi.org/10.1016/j.commatsci.2026.114788" target="_blank" rel="noopener">doi:10.1016/j.commatsci.2026.114788</a></p>
           </div>
         </li>
         <li>
