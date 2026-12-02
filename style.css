@@ -136,6 +136,10 @@ h3 { font-size: 1.1rem; margin: 0 0 .6rem; }
 .chips li { display: flex; align-items: center; gap: .6rem; background: var(--bg-alt); border: 1px solid var(--line); border-radius: 12px; padding: .55rem .9rem; }
 .chips b { font-family: var(--serif); font-size: 1.35rem; color: var(--accent); white-space: nowrap; }
 .chips span { font-size: .76rem; line-height: 1.3; color: var(--muted); }
+.hl-group { font-family: var(--serif); font-size: 1.3rem; line-height: 1.3; margin: 3.5rem 0 0; padding-left: .9rem; border-left: 4px solid var(--accent-2); }
+.hl-group:first-of-type { margin-top: 2rem; }
+.hl-group span { display: block; font-family: var(--sans); font-size: .9rem; font-weight: 400; color: var(--muted); margin-top: .3rem; }
+.shot img + img { margin-top: .9rem; }
 .credit { font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 1rem; }
 
 /* Motion */

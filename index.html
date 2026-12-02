@@ -9,7 +9,7 @@
   <meta property="og:description" content="Atomistic modeling, machine-learning interatomic potentials and thermal transport.">
   <meta property="og:type" content="website">
   <script>document.documentElement.classList.add('js')</script>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <div class="progress" id="progress" aria-hidden="true"></div>
@@ -94,7 +94,7 @@
 
     <section id="highlights" class="wrap section">
       <h2>Highlights</h2>
-      <p class="section-sub">Neuroevolution potentials for (Bi<sub>1−x</sub>Sb<sub>x</sub>)<sub>2</sub>Te<sub>3</sub> thermoelectric alloys — <em>ACS Applied Energy Materials</em>, 2026 · <a href="https://doi.org/10.1021/acsaem.6c02796" target="_blank" rel="noopener">doi:10.1021/acsaem.6c02796</a></p>
+      <h3 class="hl-group">Neuroevolution potentials for (Bi<sub>1−x</sub>Sb<sub>x</sub>)<sub>2</sub>Te<sub>3</sub> thermoelectric alloys<span><em>ACS Applied Energy Materials</em>, 2026 · <a href="https://doi.org/10.1021/acsaem.6c02796" target="_blank" rel="noopener">doi:10.1021/acsaem.6c02796</a></span></h3>
 
       <article class="hl reveal">
         <figure class="shot">
@@ -160,6 +160,75 @@
       </article>
 
       <p class="credit">Figures adapted from A. Kushwaha, A. Kumar, A. Singh, <em>ACS Appl. Energy Mater.</em> (2026), <a href="https://doi.org/10.1021/acsaem.6c02796" target="_blank" rel="noopener">doi:10.1021/acsaem.6c02796</a>. Click a figure to enlarge.</p>
+
+      <h3 class="hl-group">Ripples, strain, curvature and grain boundaries in graphene<span><em>Journal of Applied Physics</em> 137, 134302 (2025) · <a href="https://doi.org/10.1063/5.0255653" target="_blank" rel="noopener">doi:10.1063/5.0255653</a></span></h3>
+
+      <article class="hl reveal">
+        <figure class="shot">
+          <img src="images/ripples.jpg" width="1400" height="594" loading="lazy" alt="Left: thermal conductivity of graphene versus tensile strain, rising to about 980 W/mK near 3 percent strain and then falling. Right: ripple magnitude versus strain, dropping to near zero by 3 percent strain.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Strain &amp; ripples</span>
+          <h3>Decoupling the effect of ripples from tensile strain</h3>
+          <p>Green–Kubo molecular dynamics on a 150 × 100 Å² graphene sheet shows that ripples disappear above about 3% strain. Beyond that point only strain acts, and the thermal conductivity falls. Below 3%, flattening the ripples raises it, which isolates the ripple contribution.</p>
+          <ul class="chips">
+            <li><b data-count="25" data-prefix="≈" data-suffix="%">≈25%</b><span>κ increase, 0 → 3% strain<br>(ripples flatten)</span></li>
+            <li><b data-count="30" data-prefix="≈" data-suffix="%">≈30%</b><span>κ decrease,<br>3 → 10% strain</span></li>
+            <li><b data-count="1.61" data-dec="2" data-suffix="×">1.61×</b><span>ripple-free vs rippled κ<br>(≈1264 vs 785 W/mK)</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl flip reveal">
+        <figure class="shot">
+          <img src="images/phonon_strain.jpg" width="1400" height="1517" loading="lazy" alt="Four panels versus strain from 0 to 10 percent: squared RMS group velocity, mean phonon lifetime, mean free path and thermal conductivity of ripple-free graphene.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Mechanism</span>
+          <h3>Why strain lowers the thermal conductivity</h3>
+          <p>Spectral energy density analysis of a ripple-free 31 × 26 Å² sheet shows that strain flattens the phonon dispersion and shifts the density of states to lower frequency. Group velocities drop steadily, while phonon lifetimes change only modestly.</p>
+          <ul class="chips">
+            <li><b data-count="46" data-prefix="≈" data-suffix="%">≈46%</b><span>drop in squared group<br>velocity, 0 → 10% strain</span></li>
+            <li><b data-count="36" data-prefix="≈" data-suffix="%">≈36%</b><span>κ decrease,<br>0 → 3% strain</span></li>
+            <li><b data-count="31" data-prefix="≈" data-suffix="%">≈31%</b><span>κ decrease, 3 → 10%<br>(matches Green–Kubo)</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl reveal">
+        <figure class="shot">
+          <img src="images/curvature_surf.jpg" width="1400" height="554" loading="lazy" alt="Curved graphene sheets with grain boundaries at tilt angles 18.73 and 32.2 degrees, with fitted second-order polynomial surfaces.">
+          <img src="images/curvature_kappa.jpg" width="1400" height="582" loading="lazy" alt="Thermal conductivity versus maximum curvature for tilt angles 18.73 and 32.2 degrees, decreasing almost linearly.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Curvature</span>
+          <h3>Curvature lowers κ almost linearly</h3>
+          <p>A new way of bending graphene that contains grain boundaries: NPT molecular dynamics under a constant 200 bar pressure along x makes the sheet curve on its own, and the curvature is measured from a fitted surface. The Green–Kubo conductivity then decreases almost linearly with curvature, at a rate that depends on the grain-boundary tilt angle.</p>
+          <ul class="chips">
+            <li><b data-count="13" data-prefix="≈" data-suffix="%">≈13%</b><span>κ drop at θ = 18.73°<br>(120 → 105 W/mK)</span></li>
+            <li><b data-count="16" data-prefix="≈" data-suffix="%">≈16%</b><span>κ drop at θ = 32.2°<br>(92 → 77 W/mK)</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl flip reveal">
+        <figure class="shot small">
+          <img src="images/gb_angles.jpg" width="1400" height="1210" loading="lazy" alt="Seven graphene grain boundaries with tilt angles from 5.09 to 32.2 degrees, with pentagon-heptagon defects shaded.">
+          <img src="images/tilt_kappa.jpg" width="1220" height="950" loading="lazy" alt="Thermal conductivity components kappa-xx, kappa-yy and overall kappa versus grain-boundary tilt angle.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Grain boundaries</span>
+          <h3>Tilt angle controls an anisotropic conductivity</h3>
+          <p>Seven symmetric tilt grain boundaries, from 5.09° to 32.2°, show that the thermal conductivity depends strongly on the tilt angle. It is also strongly anisotropic: conduction along the grain boundary is far higher than across it.</p>
+          <ul class="chips">
+            <li><b data-count="7">7</b><span>tilt angles<br>(5.09° – 32.2°)</span></li>
+            <li><b data-count="113" data-prefix="≈">≈113</b><span>W/mK peak κ<br>at θ = 18.73°</span></li>
+            <li><b data-count="2" data-prefix="≈" data-suffix="×">≈2×</b><span>κ<sub>yy</sub> / κ<sub>xx</sub><br>at θ = 18.73°</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <p class="credit">Figures from A. Kumar, K. Abhikeern, A. Singh, <em>J. Appl. Phys.</em> <strong>137</strong>, 134302 (2025), <a href="https://doi.org/10.1063/5.0255653" target="_blank" rel="noopener">doi:10.1063/5.0255653</a>, used under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> license.</p>
     </section>
 
     <section id="publications" class="wrap section">
@@ -187,7 +256,7 @@
           <div>
             <p class="pub-title">Decoupling ripple and tensile strain effects and understanding curvature effects on thermal conductivity of polycrystalline graphene</p>
             <p class="pub-authors"><strong>A. Kumar</strong>, K. Abhikeern, A. Singh</p>
-            <p class="pub-venue"><em>Journal of Applied Physics</em> 137, 134302</p>
+            <p class="pub-venue"><em>Journal of Applied Physics</em> 137, 134302 · <a href="https://doi.org/10.1063/5.0255653" target="_blank" rel="noopener">doi:10.1063/5.0255653</a></p>
           </div>
         </li>
       </ol>
@@ -274,13 +343,13 @@
 
     // Count-up numbers
     function countUp(el) {
-      var to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), pre = el.dataset.prefix || '';
+      var to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
       if (reduce) return;
       var t0 = null, dur = 1400;
       function step(t) {
         if (!t0) t0 = t;
         var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
-        el.textContent = pre + (to * e).toFixed(dec).replace('-', '−');
+        el.textContent = pre + (to * e).toFixed(dec).replace('-', '−') + suf;
         if (p < 1) requestAnimationFrame(step);
       }
       requestAnimationFrame(step);
