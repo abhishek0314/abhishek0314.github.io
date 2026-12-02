@@ -6,10 +6,10 @@
   <title>Abhishek Kumar — Ph.D. Researcher, IIT Bombay</title>
   <meta name="description" content="Ph.D. researcher in Mechanical Engineering at IIT Bombay working on atomistic modeling, machine-learning interatomic potentials and thermal transport in functional materials.">
   <meta property="og:title" content="Abhishek Kumar — Ph.D. Researcher, IIT Bombay">
-  <meta property="og:description" content="Atomistic modeling, machine-learning interatomic potentials and thermal transport.">
+  <meta property="og:description" content="Ph.D. researcher in Mechanical Engineering at IIT Bombay working on atomistic modeling, machine-learning interatomic potentials and thermal transport in functional materials.">
   <meta property="og:type" content="website">
   <script>document.documentElement.classList.add('js')</script>
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <div class="progress" id="progress" aria-hidden="true"></div>
@@ -21,11 +21,10 @@
       <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
       <nav id="nav">
         <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#highlights">Highlights</a>
-        <a href="#publications">Publications</a>
-        <a href="#skills">Skills</a>
+        <a href="#current">Current work</a>
         <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="publications.html">Publications</a>
         <a class="nav-cta" href="#contact">Contact</a>
       </nav>
     </div>
@@ -40,7 +39,7 @@
           <h1>Abhishek Kumar</h1>
           <p class="lead">Modeling how atoms arrange and how heat moves through functional materials, with molecular dynamics and machine-learning interatomic potentials.</p>
           <div class="cta">
-            <a class="btn primary" href="#research">View research</a>
+            <a class="btn primary" href="publications.html">Publications →</a>
             <a class="btn" href="https://scholar.google.com/citations?user=IqrP6YEAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
             <a class="btn" href="https://orcid.org/0009-0006-9803-7611" target="_blank" rel="noopener">ORCID ↗</a>
             <a class="btn" href="https://www.researchgate.net/profile/Abhishek-Kumar-1075" target="_blank" rel="noopener">ResearchGate ↗</a>
@@ -54,386 +53,44 @@
       </div>
     </section>
 
-    <section id="about" class="wrap section">
+    <section id="about" class="wrap section about">
       <h2>About</h2>
-      <p class="prose">I am a Ph.D. researcher in Mechanical Engineering at IIT Bombay, supervised by Prof. Amit Singh. My work centers on atomistic modeling, machine-learning interatomic potentials and thermal transport in functional materials, with a focus on the composition- and disorder-dependent properties of Mg<sub>2</sub>Si<sub>1−x</sub>Sn<sub>x</sub> thermoelectric alloys. I validate models against density-functional theory and run large simulations on HPC clusters.</p>
+      <p>I am a Ph.D. researcher in Mechanical Engineering at IIT Bombay, working under Prof. Amit Singh. I use atomistic simulation to understand how the arrangement of atoms decides the way heat and stress move through a material. My tools are molecular dynamics, density functional theory and machine-learning interatomic potentials (NEP, DeepMD, MTP and SNAP), which reach close to DFT accuracy at a fraction of the cost and so make large, realistic simulations possible.</p>
+      <p>My doctoral work covers thermoelectric alloys such as (Bi,Sb)<sub>2</sub>Te<sub>3</sub> and Mg<sub>2</sub>(Si,Sn), graphene and its grain boundaries, and the biphenylene network, a carbon sheet built from four-, six- and eight-membered rings. I have trained and validated potentials for these systems and used them to study thermal conductivity, elastic response and fracture. I run my calculations on Linux HPC clusters with LAMMPS, GPUMD and Quantum ESPRESSO.</p>
+      <p>I came to this from experimental mechanics. During my M.Tech at NIT Srinagar, in collaboration with scientists at IGCAR Kalpakkam, I studied high-cycle fatigue and creep damage in Alloy 617M, a candidate material for advanced power-plant steam turbines. That background in fatigue, fracture and high-temperature materials still shapes how I approach the mechanical side of my simulation work. I have co-authored five journal papers so far.</p>
+      <ul class="tags" aria-label="Research interests">
+        <li>Atomistic modeling</li>
+        <li>Machine-learning interatomic potentials</li>
+        <li>Thermal transport</li>
+        <li>Thermoelectrics</li>
+        <li>2D materials</li>
+        <li>Fatigue &amp; creep</li>
+      </ul>
     </section>
 
-    <section id="research" class="wrap section">
-      <h2>Research</h2>
-      <p class="section-sub">Structure–property relationships and thermal transport in functional materials.</p>
-      <div class="cards">
-        <article class="card">
-          <span class="card-no">01</span>
-          <h3>Thermal transport in Mg<sub>2</sub>Si<sub>1−x</sub>Sn<sub>x</sub> alloys</h3>
+    <section id="current" class="wrap section">
+      <h2>Current work</h2>
+      <details class="current">
+        <summary>Thermal transport in Mg<sub>2</sub>Si<sub>1−x</sub>Sn<sub>x</sub> alloys <span class="badge">Ongoing</span></summary>
+        <div class="cur-body">
+          <p>My ongoing Ph.D. project on thermoelectric Mg<sub>2</sub>Si<sub>1−x</sub>Sn<sub>x</sub> alloys:</p>
           <ul>
             <li>Machine-learning interatomic potentials (NEP/MLIP) for composition-dependent alloy properties.</li>
             <li>Thermal conductivity versus composition and temperature using MD and Green–Kubo analysis.</li>
             <li>Ordered versus disordered Si/Sn configurations and alloy-scattering trends (Klemens-type analysis).</li>
             <li>Validation against DFT structural, elastic and cohesive properties and phonon calculations.</li>
           </ul>
-        </article>
-        <article class="card">
-          <span class="card-no">02</span>
-          <h3>Graphene: ripples, strain and curvature</h3>
-          <ul>
-            <li>Separated the effects of ripples and tensile strain on graphene's thermal conductivity.</li>
-            <li>Studied the role of curvature in polycrystalline graphene with Green–Kubo and spectral energy density methods.</li>
-          </ul>
-        </article>
-        <article class="card">
-          <span class="card-no">03</span>
-          <h3>SNAP potential for the biphenylene network</h3>
-          <ul>
-            <li>Co-developed a Spectral Neighbor Analysis Potential for the biphenylene network.</li>
-            <li>Published in <em>Computational Materials Science</em>, 2026.</li>
-          </ul>
-        </article>
-      </div>
+        </div>
+      </details>
     </section>
 
-    <section id="highlights" class="wrap section">
-      <h2>Highlights</h2>
-      <h3 class="hl-group">Neuroevolution potentials for (Bi<sub>1−x</sub>Sb<sub>x</sub>)<sub>2</sub>Te<sub>3</sub> thermoelectric alloys<span><em>ACS Applied Energy Materials</em>, 2026 · <a href="https://doi.org/10.1021/acsaem.6c02796" target="_blank" rel="noopener">doi:10.1021/acsaem.6c02796</a></span></h3>
-
-      <article class="hl reveal">
-        <figure class="shot">
-          <img src="images/abstract.jpg" width="1264" height="662" loading="lazy" alt="Workflow diagram: DFT data trains a neuroevolution potential (NEP), which drives molecular dynamics for thermal transport and elastic/tensile response of Bi–Sb–Te alloys.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Method</span>
-          <h3>From first principles to a fast, transferable potential</h3>
-          <p>A neuroevolution potential (NEP) was trained on DFT data for the full (Bi<sub>1−x</sub>Sb<sub>x</sub>)<sub>2</sub>Te<sub>3</sub> alloy series, then used for large-scale molecular dynamics of thermal transport and mechanical response in disordered systems.</p>
-          <ul class="chips">
-            <li><b data-count="2.25" data-dec="2">2.25</b><span>meV/atom<br>energy RMSE</span></li>
-            <li><b data-count="103.4" data-dec="1">103.4</b><span>meV/Å<br>force RMSE</span></li>
-            <li><b data-count="0.082" data-dec="3">0.082</b><span>GPa<br>stress RMSE</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl flip reveal">
-        <figure class="shot small">
-          <img src="images/conductivity.jpg" width="1608" height="1287" loading="lazy" alt="Lattice thermal conductivity versus Sb content in (Bi1-xSbx)2Te3 from NEMD, compared with experiments and the Klemens alloy-scattering model; a U-shaped curve with a minimum near 45 percent Sb.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Thermal transport</span>
-          <h3>Alloy disorder suppresses lattice thermal conductivity</h3>
-          <p>Non-equilibrium MD gives a U-shaped dependence on Sb content, well described by a Klemens-type alloy-scattering model and close to experimental trends. The cross-plane direction is far more sensitive to disorder than the in-plane direction.</p>
-          <ul class="chips">
-            <li><b data-count="0.47" data-dec="2">0.47</b><span>W m⁻¹K⁻¹<br>bulk-average minimum</span></li>
-            <li><b data-count="0.19" data-dec="2">0.19</b><span>W m⁻¹K⁻¹<br>cross-plane minimum</span></li>
-            <li><b data-count="45" data-prefix="≈">≈45</b><span>% Sb at<br>the minimum</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl flip reveal">
-        <figure class="shot">
-          <img src="images/anisotropy.jpg" width="2615" height="1172" loading="lazy" alt="Three-dimensional directional Young's modulus surfaces of Bi2Te3 and a 60 percent Sb alloy, showing strong anisotropy with a soft c axis.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Mechanics</span>
-          <h3>Strong, composition-dependent mechanical anisotropy</h3>
-          <p>MD tensile simulations show a factor-of-two anisotropy in Young's modulus between in-plane and cross-plane loading across the whole composition range. The alloys are more elastically anisotropic than either end-member, and develop auxetic (negative Poisson's ratio) directions.</p>
-          <ul class="chips">
-            <li><b>2.0–2.4×</b><span>in-plane / cross-plane<br>Young's modulus</span></li>
-            <li><b data-count="4.75" data-dec="2">4.75</b><span>peak elastic anisotropy<br>(80% Sb)</span></li>
-            <li><b data-count="-0.158" data-dec="3">−0.158</b><span>minimum Poisson's<br>ratio (60% Sb)</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <p class="credit">Figures adapted from A. Kushwaha, A. Kumar, A. Singh, <em>ACS Appl. Energy Mater.</em> (2026), <a href="https://doi.org/10.1021/acsaem.6c02796" target="_blank" rel="noopener">doi:10.1021/acsaem.6c02796</a>. Click a figure to enlarge.</p>
-
-      <h3 class="hl-group">Ripples, strain, curvature and grain boundaries in graphene<span><em>Journal of Applied Physics</em> 137, 134302 (2025) · <a href="https://doi.org/10.1063/5.0255653" target="_blank" rel="noopener">doi:10.1063/5.0255653</a></span></h3>
-
-      <article class="hl reveal">
-        <figure class="shot">
-          <img src="images/ripples.jpg" width="1400" height="594" loading="lazy" alt="Left: thermal conductivity of graphene versus tensile strain, rising to about 980 W/mK near 3 percent strain and then falling. Right: ripple magnitude versus strain, dropping to near zero by 3 percent strain.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Strain &amp; ripples</span>
-          <h3>Decoupling the effect of ripples from tensile strain</h3>
-          <p>Green–Kubo molecular dynamics on a 150 × 100 Å² graphene sheet shows that ripples disappear above about 3% strain. Beyond that point only strain acts, and the thermal conductivity falls. Below 3%, flattening the ripples raises it, which isolates the ripple contribution.</p>
-          <ul class="chips">
-            <li><b data-count="25" data-prefix="≈" data-suffix="%">≈25%</b><span>κ increase, 0 → 3% strain<br>(ripples flatten)</span></li>
-            <li><b data-count="30" data-prefix="≈" data-suffix="%">≈30%</b><span>κ decrease,<br>3 → 10% strain</span></li>
-            <li><b data-count="1.61" data-dec="2" data-suffix="×">1.61×</b><span>ripple-free vs rippled κ<br>(≈1264 vs 785 W/mK)</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl flip reveal">
-        <figure class="shot">
-          <img src="images/phonon_strain.jpg" width="1400" height="1517" loading="lazy" alt="Four panels versus strain from 0 to 10 percent: squared RMS group velocity, mean phonon lifetime, mean free path and thermal conductivity of ripple-free graphene.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Mechanism</span>
-          <h3>Why strain lowers the thermal conductivity</h3>
-          <p>Spectral energy density analysis of a ripple-free 31 × 26 Å² sheet shows that strain flattens the phonon dispersion and shifts the density of states to lower frequency. Group velocities drop steadily, while phonon lifetimes change only modestly.</p>
-          <ul class="chips">
-            <li><b data-count="46" data-prefix="≈" data-suffix="%">≈46%</b><span>drop in squared group<br>velocity, 0 → 10% strain</span></li>
-            <li><b data-count="36" data-prefix="≈" data-suffix="%">≈36%</b><span>κ decrease,<br>0 → 3% strain</span></li>
-            <li><b data-count="31" data-prefix="≈" data-suffix="%">≈31%</b><span>κ decrease, 3 → 10%<br>(matches Green–Kubo)</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl reveal">
-        <figure class="shot">
-          <img src="images/curvature_surf.jpg" width="1400" height="554" loading="lazy" alt="Curved graphene sheets with grain boundaries at tilt angles 18.73 and 32.2 degrees, with fitted second-order polynomial surfaces.">
-          <img src="images/curvature_kappa.jpg" width="1400" height="582" loading="lazy" alt="Thermal conductivity versus maximum curvature for tilt angles 18.73 and 32.2 degrees, decreasing almost linearly.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Curvature</span>
-          <h3>Curvature lowers κ almost linearly</h3>
-          <p>A new way of bending graphene that contains grain boundaries: NPT molecular dynamics under a constant 200 bar pressure along x makes the sheet curve on its own, and the curvature is measured from a fitted surface. The Green–Kubo conductivity then decreases almost linearly with curvature, at a rate that depends on the grain-boundary tilt angle.</p>
-          <ul class="chips">
-            <li><b data-count="13" data-prefix="≈" data-suffix="%">≈13%</b><span>κ drop at θ = 18.73°<br>(120 → 105 W/mK)</span></li>
-            <li><b data-count="16" data-prefix="≈" data-suffix="%">≈16%</b><span>κ drop at θ = 32.2°<br>(92 → 77 W/mK)</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl flip reveal">
-        <figure class="shot small">
-          <img src="images/gb_angles.jpg" width="1400" height="1210" loading="lazy" alt="Seven graphene grain boundaries with tilt angles from 5.09 to 32.2 degrees, with pentagon-heptagon defects shaded.">
-          <img src="images/tilt_kappa.jpg" width="1220" height="950" loading="lazy" alt="Thermal conductivity components kappa-xx, kappa-yy and overall kappa versus grain-boundary tilt angle.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Grain boundaries</span>
-          <h3>Tilt angle controls an anisotropic conductivity</h3>
-          <p>Seven symmetric tilt grain boundaries, from 5.09° to 32.2°, show that the thermal conductivity depends strongly on the tilt angle. It is also strongly anisotropic: conduction along the grain boundary is far higher than across it.</p>
-          <ul class="chips">
-            <li><b data-count="7">7</b><span>tilt angles<br>(5.09° – 32.2°)</span></li>
-            <li><b data-count="113" data-prefix="≈">≈113</b><span>W/mK peak κ<br>at θ = 18.73°</span></li>
-            <li><b data-count="2" data-prefix="≈" data-suffix="×">≈2×</b><span>κ<sub>yy</sub> / κ<sub>xx</sub><br>at θ = 18.73°</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <p class="credit">Figures from A. Kumar, K. Abhikeern, A. Singh, <em>J. Appl. Phys.</em> <strong>137</strong>, 134302 (2025), <a href="https://doi.org/10.1063/5.0255653" target="_blank" rel="noopener">doi:10.1063/5.0255653</a>, used under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> license.</p>
-
-      <h3 class="hl-group">A SNAP machine-learning potential for the biphenylene network<span><em>Computational Materials Science</em> 271, 114788 (2026) · <a href="https://doi.org/10.1016/j.commatsci.2026.114788" target="_blank" rel="noopener">doi:10.1016/j.commatsci.2026.114788</a> · <a href="https://github.com/ashwani12-cmd/BPN-MLIP-Dataset-and-Models" target="_blank" rel="noopener">dataset &amp; models on GitHub</a></span></h3>
-
-      <article class="hl reveal">
-        <figure class="shot small">
-          <img src="images/snap_cell.jpg" width="1220" height="1430" loading="lazy" alt="Biphenylene network: a rectangular unit cell with four-, six- and eight-membered carbon rings, with the four inequivalent C–C bond lengths d1 to d4 marked.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Model</span>
-          <h3>A compact, data-efficient potential</h3>
-          <p>The biphenylene network (BPN) is a carbon monolayer made of four-, six- and eight-membered rings. A Spectral Neighbor Analysis Potential (SNAP) was fitted by linear regression on bispectrum descriptors, using only 104 training structures, with fitting weights and cutoff tuned by a genetic algorithm. A new bispectrum-norm check confirms that the high-temperature MD stays within the training data.</p>
-          <ul class="chips">
-            <li><b data-count="104">104</b><span>training<br>configurations</span></li>
-            <li><b data-count="63">63</b><span>independent<br>test configurations</span></li>
-            <li><b data-count="800" data-suffix=" K">800 K</b><span>MD stays inside<br>the training manifold</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl flip reveal">
-        <figure class="shot">
-          <img src="images/snap_parity.jpg" width="1400" height="1243" loading="lazy" alt="Parity plots of SNAP against DFT for the unseen test set: cohesive energy, atomic force components and stress components, all lying close to the diagonal.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Accuracy</span>
-          <h3>Near-DFT accuracy on unseen structures</h3>
-          <p>On the held-out test set, SNAP predictions of energy, forces and stresses track DFT closely, and the errors are similar to those on the training set, so there is no sign of overfitting. SNAP and DFT give identical lattice constants (a = 3.758 Å, b = 4.52 Å) and the same cohesive energy of −8.66 eV/atom.</p>
-          <ul class="chips">
-            <li><b data-count="2.42" data-dec="2">2.42</b><span>meV/atom<br>energy MAE</span></li>
-            <li><b data-count="0.179" data-dec="3">0.179</b><span>eV/Å<br>force MAE</span></li>
-            <li><b data-count="0.068" data-dec="3">0.068</b><span>GPa<br>stress MAE</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl reveal">
-        <figure class="shot">
-          <img src="images/snap_elastic.jpg" width="1400" height="1211" loading="lazy" alt="Temperature dependence from 0 to 800 K of the elastic constants C11, C22, C12 and C66, the Young's moduli along x and y, and the Poisson's ratios, with linear fits.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Mechanics</span>
-          <h3>Elastic constants and their temperature dependence</h3>
-          <p>SNAP reproduces the full in-plane elastic tensor from molecular statics, with an average error of 2.67% against DFT. Empirical potentials fail here: Tersoff and AIREBO give an unphysical, unstable shear constant C<sub>66</sub>. Linear temperature laws are reported for all four elastic constants for the first time, showing a strongly direction-dependent softening.</p>
-          <ul class="chips">
-            <li><b data-count="2.67" data-dec="2" data-suffix="%">2.67%</b><span>average error<br>vs DFT</span></li>
-            <li><b data-count="720">720</b><span>GPa Young's modulus<br>along x (0 K)</span></li>
-            <li><b data-count="605">605</b><span>GPa Young's modulus<br>along y (0 K)</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl flip reveal">
-        <figure class="shot">
-          <img src="images/snap_phonon.jpg" width="1400" height="810" loading="lazy" alt="Phonon dispersion of the biphenylene network along Gamma-X-S-Y-Gamma: SNAP (red) against DFT (dashed black), together with the Brillouin-zone path.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Phonons</span>
-          <h3>Phonon dispersion matches DFT</h3>
-          <p>The acoustic branches, which carry most of the heat, coincide almost perfectly with DFT along Γ–X–S–Y–Γ. Small deviations appear only in the optical branches, which have little effect on heat conduction. This gives DFT-level group velocities and scattering phase space for thermal transport.</p>
-          <ul class="chips">
-            <li><b>Acoustic</b><span>branches coincide<br>with DFT</span></li>
-            <li><b data-count="3" data-prefix="≈" data-suffix="%">≈3%</b><span>optical-mode blue shift<br>(1–2 THz)</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl reveal">
-        <figure class="shot small">
-          <img src="images/snap_fracture.jpg" width="1260" height="980" loading="lazy" alt="Far-field stress-strain curves of pre-cracked biphenylene sheets loaded along x and y, failing in a brittle way at about 18.4 and 27.3 GPa.">
-          <img src="images/snap_rdf.jpg" width="1270" height="1000" loading="lazy" alt="Radial distribution function of graphene from the SNAP model compared with AIREBO, with peaks at the same positions.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Fracture &amp; transferability</span>
-          <h3>Anisotropic fracture toughness, with no fracture data in training</h3>
-          <p>Crack simulations on pre-cracked sheets show brittle failure and a clear anisotropy in the stress-intensity factor, with no bond-breaking configuration in the training set. Trained on monolayer BPN only, the model also reproduces the radial distribution function of graphene and the geometry of bilayer BPN. It does not transfer to the energetics of graphene or interlayer binding, and the paper states that limit explicitly.</p>
-          <ul class="chips">
-            <li><b data-count="1.03" data-dec="2">1.03</b><span>MPa√m fracture toughness<br>(x-direction crack)</span></li>
-            <li><b data-count="1.53" data-dec="2">1.53</b><span>MPa√m fracture toughness<br>(y-direction crack)</span></li>
-            <li><b data-count="0.02" data-dec="2" data-prefix="&lt;">&lt;0.02</b><span>Å bilayer positional<br>RMSD vs DFT</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl flip reveal">
-        <figure class="shot">
-          <img src="images/snap_kappa.jpg" width="1400" height="1105" loading="lazy" alt="Lattice thermal conductivity of the biphenylene network from 300 to 800 K: kappa-xx, kappa-yy and the average on linear and log-log axes, and the anisotropy ratio kappa-xx over kappa-yy versus temperature.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Thermal transport</span>
-          <h3>Anisotropic, power-law thermal conductivity</h3>
-          <p>Green–Kubo molecular dynamics with SNAP gives a physically consistent convex decay with temperature that follows a power law, and agrees with four-phonon DFT–BTE predictions. The optimized Tersoff potential underestimates the conductivity severalfold and misses the anisotropy.</p>
-          <ul class="chips">
-            <li><b data-count="254.9" data-dec="1">254.9</b><span>W/mK κ<sub>xx</sub> at 300 K<br>(Tersoff: 49.1)</span></li>
-            <li><b data-count="145.8" data-dec="1">145.8</b><span>W/mK κ<sub>yy</sub> at 300 K<br>(Tersoff: 57.8)</span></li>
-            <li><b>T<sup>−1.00</sup></b><span>scaling of the<br>average κ</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <p class="credit">Figures from A. Kushwaha, A. Kumar, A. Singh, <em>Comput. Mater. Sci.</em> <strong>271</strong>, 114788 (2026), <a href="https://doi.org/10.1016/j.commatsci.2026.114788" target="_blank" rel="noopener">doi:10.1016/j.commatsci.2026.114788</a>.</p>
-
-      <h3 class="hl-group">HCF–creep interaction in Alloy 617M<span>M.Tech work at NIT Srinagar · <em>International Journal of Fatigue</em> 136, 105612 (2020) · <a href="https://doi.org/10.1016/j.ijfatigue.2020.105612" target="_blank" rel="noopener">doi:10.1016/j.ijfatigue.2020.105612</a></span></h3>
-
-      <article class="hl reveal">
-        <figure class="shot">
-          <img src="images/fat_waveform.jpg" width="1400" height="622" loading="lazy" alt="Loading waveform of the HCF–creep interaction test: blocks of N fully reversed fatigue cycles alternating with a hold of duration t at the maximum stress.">
-          <img src="images/fat_sn.jpg" width="1230" height="980" loading="lazy" alt="S-N curve of Alloy 617M at 700 degrees Celsius under HCF cycling, with an endurance limit of 300 MPa, well above the 248 MPa yield strength.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Method</span>
-          <h3>A new test: fatigue cycling with periodic creep holds</h3>
-          <p>Alloy 617M is a candidate for the steam turbines of advanced ultra-supercritical power plants. Hourglass specimens were tested at 700 °C under fully reversed loading, with a hold at the maximum stress inserted after every block of fatigue cycles. The block size sets the fatigue damage and the hold time sets the creep damage. The plain HCF endurance limit is 300 MPa, above the 248 MPa yield strength, an anomaly attributed to dynamic strain ageing.</p>
-          <ul class="chips">
-            <li><b data-count="300" data-suffix=" MPa">300 MPa</b><span>endurance limit<br>(plain HCF, 700 °C)</span></li>
-            <li><b data-count="248" data-suffix=" MPa">248 MPa</b><span>yield strength<br>at 700 °C</span></li>
-            <li><b>8–80 h</b><span>hold times<br>studied</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl flip reveal">
-        <figure class="shot small">
-          <img src="images/fat_modsn.jpg" width="1240" height="2150" loading="lazy" alt="Modified S-N curves of Alloy 617M including creep for HCF block sizes of 1.6 million and 3.3 million cycles, showing the endurance limit shifted downward.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Endurance limit</span>
-          <h3>Creep lowers the endurance limit, depending on block size</h3>
-          <p>With creep holds, failures appear at stresses where plain HCF runs out, so the S-N curve shifts downward. The shift depends on both the block size and the hold temperature. Smaller blocks accumulate more creep damage in the same 10<sup>7</sup> cycles, so they lower the limit more. This calls for re-evaluating HCF design rules for high-temperature turbine components.</p>
-          <ul class="chips">
-            <li><b>300 → 250 MPa</b><span>endurance limit,<br>block size 1.6 × 10<sup>6</sup></span></li>
-            <li><b>300 → 270 MPa</b><span>endurance limit,<br>block size 3.3 × 10<sup>6</sup></span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl reveal">
-        <figure class="shot small">
-          <img src="images/fat_hci.jpg" width="1240" height="2140" loading="lazy" alt="HCF–creep interaction diagrams of creep damage t over t_r against fatigue damage N over N_f for block sizes of 1.6 million and 3.3 million cycles, with the safe envelope shaded and the knee point marked.">
-          <img src="images/fat_hci_gen.jpg" width="1220" height="1030" loading="lazy" alt="Generalized HCF–creep interaction diagram combining both block sizes, with a knee point at 0.33, 0.05.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Design diagram</span>
-          <h3>An HCF–creep interaction diagram with a safe envelope</h3>
-          <p>The test data were converted into an interaction diagram of creep damage (t/t<sub>r</sub>) against fatigue damage (N/N<sub>f</sub>), in the spirit of creep–fatigue interaction diagrams. The knee point marks the maximum allowable damage in service, and the region under it is the safe envelope. The knee point depends strongly on block size. The smaller block gives the more conservative diagram, and the block-size-independent version has the same knee point as the smaller block.</p>
-          <ul class="chips">
-            <li><b>(0.33, 0.05)</b><span>knee point,<br>block size 1.6 × 10<sup>6</sup></span></li>
-            <li><b>(0.34, 0.20)</b><span>knee point,<br>block size 3.3 × 10<sup>6</sup></span></li>
-            <li><b>(0.33, 0.05)</b><span>generalized<br>(all block sizes)</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl flip reveal">
-        <figure class="shot">
-          <img src="images/fat_fracture_b.jpg" width="1400" height="534" loading="lazy" alt="SEM fracture surface of an HCF–creep test showing fatigue striations together with intergranular cracking.">
-          <img src="images/fat_fracture_d.jpg" width="1210" height="960" loading="lazy" alt="SEM fracture surface after a hold at 750 degrees Celsius showing grain-boundary facets and pockets of striations.">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Fractography</span>
-          <h3>Fracture surfaces confirm the role of creep</h3>
-          <p>A specimen cycled without a hold at 300 MPa ran out with negligible surface damage. With a 16-hour hold at the same stress, SEM shows intergranular cracking alongside fatigue striations. When the hold temperature is raised to 750 °C the fracture surface shows grain-boundary facets and oxide scales, and the grain-boundary carbides have coarsened. This indicates that oxidation and in-situ precipitation act together with creep damage.</p>
-          <ul class="chips">
-            <li><b>Intergranular</b><span>cracking added by<br>creep holds</span></li>
-            <li><b>750 °C</b><span>hold: grain-boundary facets,<br>oxide scales</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <p class="credit">Figures from A. Kumar, A. Sarkar, A. Nagesha, G. A. Harmain, <em>Int. J. Fatigue</em> <strong>136</strong>, 105612 (2020), <a href="https://doi.org/10.1016/j.ijfatigue.2020.105612" target="_blank" rel="noopener">doi:10.1016/j.ijfatigue.2020.105612</a>.</p>
-    </section>
-
-    <section id="publications" class="wrap section">
-      <h2>Publications</h2>
-      <h3 class="pub-group">Ph.D. — IIT Bombay</h3>
-      <ol class="pubs">
-        <li>
-          <span class="year">2026</span>
-          <div>
-            <p class="pub-title">Atomistic Study of Alloying Effects in (Bi<sub>1−x</sub>Sb<sub>x</sub>)<sub>2</sub>Te<sub>3</sub> Thermoelectric Materials Using Neuroevolution Potentials</p>
-            <p class="pub-authors">A. Kushwaha, <strong>A. Kumar</strong>, A. Singh</p>
-            <p class="pub-venue"><em>ACS Applied Energy Materials</em> (2026) · <a href="https://doi.org/10.1021/acsaem.6c02796" target="_blank" rel="noopener">doi:10.1021/acsaem.6c02796</a></p>
-          </div>
-        </li>
-        <li>
-          <span class="year">2026</span>
-          <div>
-            <p class="pub-title">A SNAP potential for the biphenylene network</p>
-            <p class="pub-authors">A. Kushwaha, <strong>A. Kumar</strong>, A. Singh</p>
-            <p class="pub-venue"><em>Computational Materials Science</em> 271, 114788 · <a href="https://doi.org/10.1016/j.commatsci.2026.114788" target="_blank" rel="noopener">doi:10.1016/j.commatsci.2026.114788</a></p>
-          </div>
-        </li>
-        <li>
-          <span class="year">2025</span>
-          <div>
-            <p class="pub-title">Decoupling ripple and tensile strain effects and understanding curvature effects on thermal conductivity of polycrystalline graphene</p>
-            <p class="pub-authors"><strong>A. Kumar</strong>, K. Abhikeern, A. Singh</p>
-            <p class="pub-venue"><em>Journal of Applied Physics</em> 137, 134302 · <a href="https://doi.org/10.1063/5.0255653" target="_blank" rel="noopener">doi:10.1063/5.0255653</a></p>
-          </div>
-        </li>
-      </ol>
-      <h3 class="pub-group">M.Tech — NIT Srinagar</h3>
-      <ol class="pubs">
-        <li>
-          <span class="year">2020</span>
-          <div>
-            <p class="pub-title">Influence of creep damage on HCF behavior in alloy 617 M</p>
-            <p class="pub-authors">A. Sarkar, <strong>A. Kumar</strong>, A. Nagesha, G. A. Harmain</p>
-            <p class="pub-venue"><em>International Journal of Pressure Vessels and Piping</em> 188, 104194</p>
-          </div>
-        </li>
-        <li>
-          <span class="year">2020</span>
-          <div>
-            <p class="pub-title">Generation of HCF-creep interaction diagram in Alloy 617M at 973 K</p>
-            <p class="pub-authors"><strong>A. Kumar</strong>, A. Sarkar, A. Nagesha, G. A. Harmain</p>
-            <p class="pub-venue"><em>International Journal of Fatigue</em> 136, 105612 · <a href="https://doi.org/10.1016/j.ijfatigue.2020.105612" target="_blank" rel="noopener">doi:10.1016/j.ijfatigue.2020.105612</a></p>
-          </div>
-        </li>
-      </ol>
-      <p class="more-links"><a class="more" href="https://scholar.google.com/citations?user=IqrP6YEAAAAJ" target="_blank" rel="noopener">Google Scholar →</a> <a class="more" href="https://orcid.org/0009-0006-9803-7611" target="_blank" rel="noopener">ORCID →</a> <a class="more" href="https://www.researchgate.net/profile/Abhishek-Kumar-1075" target="_blank" rel="noopener">ResearchGate →</a></p>
+    <section id="education" class="wrap section">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li><span class="when">2021 – June 2027 (expected)</span><strong>Ph.D., Mechanical Engineering</strong><span class="where">Indian Institute of Technology Bombay</span></li>
+        <li><span class="when">2017 – 2019</span><strong>M.Tech., Mechanical System Design</strong><span class="where">National Institute of Technology Srinagar</span></li>
+        <li><span class="when">2010 – 2014</span><strong>B.Tech., Mechanical Engineering</strong><span class="where">Sri Lakshmi Ammal Engineering College (Anna University)</span></li>
+      </ul>
     </section>
 
     <section id="skills" class="wrap section">
@@ -447,15 +104,6 @@
         <div class="skill"><h3>Computational workflow</h3><p>Linux/Ubuntu, Bash, Python, HPC clusters, Slurm job scheduling</p></div>
         <div class="skill"><h3>Analysis</h3><p>Python-based data analysis and plotting; composition- and temperature-dependent property analysis</p></div>
       </div>
-    </section>
-
-    <section id="education" class="wrap section">
-      <h2>Education</h2>
-      <ul class="timeline">
-        <li><span class="when">2021 – June 2027 (expected)</span><strong>Ph.D., Mechanical Engineering</strong><span class="where">Indian Institute of Technology Bombay</span></li>
-        <li><span class="when">2017 – 2019</span><strong>M.Tech., Mechanical System Design</strong><span class="where">National Institute of Technology Srinagar</span></li>
-        <li><span class="when">2010 – 2014</span><strong>B.Tech., Mechanical Engineering</strong><span class="where">Sri Lakshmi Ammal Engineering College (Anna University)</span></li>
-      </ul>
     </section>
 
     <section id="contact" class="wrap section">
