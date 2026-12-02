@@ -9,7 +9,7 @@
   <meta property="og:description" content="Atomistic modeling, machine-learning interatomic potentials and thermal transport.">
   <meta property="og:type" content="website">
   <script>document.documentElement.classList.add('js')</script>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <div class="progress" id="progress" aria-hidden="true"></div>
@@ -113,21 +113,6 @@
       </article>
 
       <article class="hl flip reveal">
-        <figure class="shot small">
-          <img src="images/phonon.jpg" width="716" height="535" loading="lazy" alt="Phonon dispersion of Bi2Te3 along Gamma-M-K-Gamma: NEP (blue) compared with DFT (red).">
-        </figure>
-        <div class="hl-text">
-          <span class="tag">Validation</span>
-          <h3>Reproduces DFT phonons and elastic constants</h3>
-          <p>The NEP phonon dispersion of Bi<sub>2</sub>Te<sub>3</sub> follows the DFT reference along Γ–M–K–Γ, and the independent elastic constants agree with DFT to within 0.6–12.5%. Lattice parameters and cohesive energies match to the reported precision.</p>
-          <ul class="chips">
-            <li><b data-count="45">45</b><span>phonon branches<br>compared</span></li>
-            <li><b>0.6–12.5%</b><span>elastic-constant<br>deviation from DFT</span></li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="hl reveal">
         <figure class="shot small">
           <img src="images/conductivity.jpg" width="1608" height="1287" loading="lazy" alt="Lattice thermal conductivity versus Sb content in (Bi1-xSbx)2Te3 from NEMD, compared with experiments and the Klemens alloy-scattering model; a U-shaped curve with a minimum near 45 percent Sb.">
         </figure>
@@ -329,6 +314,75 @@
       </article>
 
       <p class="credit">Figures from A. Kushwaha, A. Kumar, A. Singh, <em>Comput. Mater. Sci.</em> <strong>271</strong>, 114788 (2026), <a href="https://doi.org/10.1016/j.commatsci.2026.114788" target="_blank" rel="noopener">doi:10.1016/j.commatsci.2026.114788</a>.</p>
+
+      <h3 class="hl-group">HCF–creep interaction in Alloy 617M<span>M.Tech work at NIT Srinagar · <em>International Journal of Fatigue</em> 136, 105612 (2020) · <a href="https://doi.org/10.1016/j.ijfatigue.2020.105612" target="_blank" rel="noopener">doi:10.1016/j.ijfatigue.2020.105612</a></span></h3>
+
+      <article class="hl reveal">
+        <figure class="shot">
+          <img src="images/fat_waveform.jpg" width="1400" height="622" loading="lazy" alt="Loading waveform of the HCF–creep interaction test: blocks of N fully reversed fatigue cycles alternating with a hold of duration t at the maximum stress.">
+          <img src="images/fat_sn.jpg" width="1230" height="980" loading="lazy" alt="S-N curve of Alloy 617M at 700 degrees Celsius under HCF cycling, with an endurance limit of 300 MPa, well above the 248 MPa yield strength.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Method</span>
+          <h3>A new test: fatigue cycling with periodic creep holds</h3>
+          <p>Alloy 617M is a candidate for the steam turbines of advanced ultra-supercritical power plants. Hourglass specimens were tested at 700 °C under fully reversed loading, with a hold at the maximum stress inserted after every block of fatigue cycles. The block size sets the fatigue damage and the hold time sets the creep damage. The plain HCF endurance limit is 300 MPa, above the 248 MPa yield strength, an anomaly attributed to dynamic strain ageing.</p>
+          <ul class="chips">
+            <li><b data-count="300" data-suffix=" MPa">300 MPa</b><span>endurance limit<br>(plain HCF, 700 °C)</span></li>
+            <li><b data-count="248" data-suffix=" MPa">248 MPa</b><span>yield strength<br>at 700 °C</span></li>
+            <li><b>8–80 h</b><span>hold times<br>studied</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl flip reveal">
+        <figure class="shot small">
+          <img src="images/fat_modsn.jpg" width="1240" height="2150" loading="lazy" alt="Modified S-N curves of Alloy 617M including creep for HCF block sizes of 1.6 million and 3.3 million cycles, showing the endurance limit shifted downward.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Endurance limit</span>
+          <h3>Creep lowers the endurance limit, depending on block size</h3>
+          <p>With creep holds, failures appear at stresses where plain HCF runs out, so the S-N curve shifts downward. The shift depends on both the block size and the hold temperature. Smaller blocks accumulate more creep damage in the same 10<sup>7</sup> cycles, so they lower the limit more. This calls for re-evaluating HCF design rules for high-temperature turbine components.</p>
+          <ul class="chips">
+            <li><b>300 → 250 MPa</b><span>endurance limit,<br>block size 1.6 × 10<sup>6</sup></span></li>
+            <li><b>300 → 270 MPa</b><span>endurance limit,<br>block size 3.3 × 10<sup>6</sup></span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl reveal">
+        <figure class="shot small">
+          <img src="images/fat_hci.jpg" width="1240" height="2140" loading="lazy" alt="HCF–creep interaction diagrams of creep damage t over t_r against fatigue damage N over N_f for block sizes of 1.6 million and 3.3 million cycles, with the safe envelope shaded and the knee point marked.">
+          <img src="images/fat_hci_gen.jpg" width="1220" height="1030" loading="lazy" alt="Generalized HCF–creep interaction diagram combining both block sizes, with a knee point at 0.33, 0.05.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Design diagram</span>
+          <h3>An HCF–creep interaction diagram with a safe envelope</h3>
+          <p>The test data were converted into an interaction diagram of creep damage (t/t<sub>r</sub>) against fatigue damage (N/N<sub>f</sub>), in the spirit of creep–fatigue interaction diagrams. The knee point marks the maximum allowable damage in service, and the region under it is the safe envelope. The knee point depends strongly on block size. The smaller block gives the more conservative diagram, and the block-size-independent version has the same knee point as the smaller block.</p>
+          <ul class="chips">
+            <li><b>(0.33, 0.05)</b><span>knee point,<br>block size 1.6 × 10<sup>6</sup></span></li>
+            <li><b>(0.34, 0.20)</b><span>knee point,<br>block size 3.3 × 10<sup>6</sup></span></li>
+            <li><b>(0.33, 0.05)</b><span>generalized<br>(all block sizes)</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl flip reveal">
+        <figure class="shot">
+          <img src="images/fat_fracture_b.jpg" width="1400" height="534" loading="lazy" alt="SEM fracture surface of an HCF–creep test showing fatigue striations together with intergranular cracking.">
+          <img src="images/fat_fracture_d.jpg" width="1210" height="960" loading="lazy" alt="SEM fracture surface after a hold at 750 degrees Celsius showing grain-boundary facets and pockets of striations.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Fractography</span>
+          <h3>Fracture surfaces confirm the role of creep</h3>
+          <p>A specimen cycled without a hold at 300 MPa ran out with negligible surface damage. With a 16-hour hold at the same stress, SEM shows intergranular cracking alongside fatigue striations. When the hold temperature is raised to 750 °C the fracture surface shows grain-boundary facets and oxide scales, and the grain-boundary carbides have coarsened. This indicates that oxidation and in-situ precipitation act together with creep damage.</p>
+          <ul class="chips">
+            <li><b>Intergranular</b><span>cracking added by<br>creep holds</span></li>
+            <li><b>750 °C</b><span>hold: grain-boundary facets,<br>oxide scales</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <p class="credit">Figures from A. Kumar, A. Sarkar, A. Nagesha, G. A. Harmain, <em>Int. J. Fatigue</em> <strong>136</strong>, 105612 (2020), <a href="https://doi.org/10.1016/j.ijfatigue.2020.105612" target="_blank" rel="noopener">doi:10.1016/j.ijfatigue.2020.105612</a>.</p>
     </section>
 
     <section id="publications" class="wrap section">
@@ -375,7 +429,7 @@
           <div>
             <p class="pub-title">Generation of HCF-creep interaction diagram in Alloy 617M at 973 K</p>
             <p class="pub-authors"><strong>A. Kumar</strong>, A. Sarkar, A. Nagesha, G. A. Harmain</p>
-            <p class="pub-venue"><em>International Journal of Fatigue</em> 136, 105612</p>
+            <p class="pub-venue"><em>International Journal of Fatigue</em> 136, 105612 · <a href="https://doi.org/10.1016/j.ijfatigue.2020.105612" target="_blank" rel="noopener">doi:10.1016/j.ijfatigue.2020.105612</a></p>
           </div>
         </li>
       </ol>
