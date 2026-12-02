@@ -4,41 +4,62 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abhishek Kumar — Ph.D. Researcher, IIT Bombay</title>
-  <meta name="description" content="Ph.D. researcher in Mechanical Engineering at IIT Bombay working on atomistic modeling, machine-learning interatomic potentials and thermal transport.">
+  <meta name="description" content="Ph.D. researcher in Mechanical Engineering at IIT Bombay working on atomistic modeling, machine-learning interatomic potentials and thermal transport in functional materials.">
+  <meta property="og:title" content="Abhishek Kumar — Ph.D. Researcher, IIT Bombay">
+  <meta property="og:description" content="Atomistic modeling, machine-learning interatomic potentials and thermal transport.">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="#top">Abhishek Kumar</a>
-      <nav>
+      <a class="brand" href="#top"><span class="mark">AK</span> Abhishek Kumar</a>
+      <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+      <nav id="nav">
+        <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">Mechanical Engineering · IIT Bombay</p>
-        <h1>Abhishek Kumar</h1>
-        <p class="lead">Ph.D. researcher modeling how atoms arrange and how heat moves through functional materials, using molecular dynamics and machine-learning interatomic potentials.</p>
-        <div class="cta">
-          <a class="btn primary" href="https://scholar.google.com/citations?user=IqrP6YEAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-          <a class="btn" href="#contact">Get in touch</a>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Ph.D. Researcher · Mechanical Engineering</p>
+          <h1>Abhishek Kumar</h1>
+          <p class="lead">Modeling how atoms arrange and how heat moves through functional materials, with molecular dynamics and machine-learning interatomic potentials.</p>
+          <div class="cta">
+            <a class="btn primary" href="#research">View research</a>
+            <a class="btn" href="https://scholar.google.com/citations?user=IqrP6YEAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
         </div>
+        <aside class="hero-card" aria-label="At a glance">
+          <div class="stat"><span class="num">4</span><span class="lbl">Journal publications</span></div>
+          <div class="stat"><span class="num">4</span><span class="lbl">ML potential families<br><small>NEP · DeepMD · MTP · SNAP</small></span></div>
+          <div class="stat"><span class="num">IITB</span><span class="lbl">Indian Institute of Technology Bombay<br><small>Ph.D. expected June 2027</small></span></div>
+        </aside>
       </div>
     </section>
 
-    <section id="research" class="wrap">
+    <section id="about" class="wrap section">
+      <h2>About</h2>
+      <p class="prose">I am a Ph.D. researcher in Mechanical Engineering at IIT Bombay, supervised by Prof. Amit Singh. My work centers on atomistic modeling, machine-learning interatomic potentials and thermal transport in functional materials, with a focus on the composition- and disorder-dependent properties of Mg<sub>2</sub>Si<sub>1−x</sub>Sn<sub>x</sub> thermoelectric alloys. I validate models against density-functional theory and run large simulations on HPC clusters.</p>
+    </section>
+
+    <section id="research" class="wrap section">
       <h2>Research</h2>
-      <p>My doctoral work, supervised by Prof. Amit Singh, studies structure–property relationships and thermal transport in functional materials. I develop and validate machine-learning potentials (NEP, DeepMD, MTP, SNAP) and check them against DFT.</p>
+      <p class="section-sub">Structure–property relationships and thermal transport in functional materials.</p>
       <div class="cards">
         <article class="card">
+          <span class="card-no">01</span>
           <h3>Thermal transport in Mg<sub>2</sub>Si<sub>1−x</sub>Sn<sub>x</sub> alloys</h3>
           <ul>
             <li>Machine-learning interatomic potentials (NEP/MLIP) for composition-dependent alloy properties.</li>
@@ -48,6 +69,7 @@
           </ul>
         </article>
         <article class="card">
+          <span class="card-no">02</span>
           <h3>Graphene: ripples, strain and curvature</h3>
           <ul>
             <li>Separated the effects of ripples and tensile strain on graphene's thermal conductivity.</li>
@@ -55,6 +77,7 @@
           </ul>
         </article>
         <article class="card">
+          <span class="card-no">03</span>
           <h3>SNAP potential for the biphenylene network</h3>
           <ul>
             <li>Co-developed a Spectral Neighbor Analysis Potential for the biphenylene network.</li>
@@ -64,45 +87,76 @@
       </div>
     </section>
 
-    <section id="publications" class="wrap">
+    <section id="publications" class="wrap section">
       <h2>Publications</h2>
       <ol class="pubs">
-        <li>A. Kushwaha, <strong>A. Kumar</strong>, and A. Singh, “A SNAP potential for the biphenylene network,” <em>Computational Materials Science</em>, <strong>271</strong>, 114788 (2026).</li>
-        <li><strong>A. Kumar</strong>, K. Abhikeern, and A. Singh, “Decoupling ripple and tensile strain effects and understanding curvature effects on thermal conductivity of polycrystalline graphene,” <em>Journal of Applied Physics</em>, <strong>137</strong>, 134302 (2025).</li>
-        <li>A. Sarkar, <strong>A. Kumar</strong>, A. Nagesha, and G. A. Harmain, “Influence of creep damage on HCF behavior in alloy 617 M,” <em>International Journal of Pressure Vessels and Piping</em>, <strong>188</strong>, 104194 (2020).</li>
-        <li><strong>A. Kumar</strong>, A. Sarkar, A. Nagesha, and G. A. Harmain, “Generation of HCF-creep interaction diagram in Alloy 617M at 973 K,” <em>International Journal of Fatigue</em>, <strong>136</strong>, 105612 (2020).</li>
+        <li>
+          <span class="year">2026</span>
+          <div>
+            <p class="pub-title">A SNAP potential for the biphenylene network</p>
+            <p class="pub-authors">A. Kushwaha, <strong>A. Kumar</strong>, A. Singh</p>
+            <p class="pub-venue"><em>Computational Materials Science</em> 271, 114788</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <div>
+            <p class="pub-title">Decoupling ripple and tensile strain effects and understanding curvature effects on thermal conductivity of polycrystalline graphene</p>
+            <p class="pub-authors"><strong>A. Kumar</strong>, K. Abhikeern, A. Singh</p>
+            <p class="pub-venue"><em>Journal of Applied Physics</em> 137, 134302</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2020</span>
+          <div>
+            <p class="pub-title">Influence of creep damage on HCF behavior in alloy 617 M</p>
+            <p class="pub-authors">A. Sarkar, <strong>A. Kumar</strong>, A. Nagesha, G. A. Harmain</p>
+            <p class="pub-venue"><em>International Journal of Pressure Vessels and Piping</em> 188, 104194</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2020</span>
+          <div>
+            <p class="pub-title">Generation of HCF-creep interaction diagram in Alloy 617M at 973 K</p>
+            <p class="pub-authors"><strong>A. Kumar</strong>, A. Sarkar, A. Nagesha, G. A. Harmain</p>
+            <p class="pub-venue"><em>International Journal of Fatigue</em> 136, 105612</p>
+          </div>
+        </li>
       </ol>
-      <p><a href="https://scholar.google.com/citations?user=IqrP6YEAAAAJ" target="_blank" rel="noopener">Full list on Google Scholar →</a></p>
+      <p><a class="more" href="https://scholar.google.com/citations?user=IqrP6YEAAAAJ" target="_blank" rel="noopener">Full list on Google Scholar →</a></p>
     </section>
 
-    <section id="skills" class="wrap">
+    <section id="skills" class="wrap section">
       <h2>Technical skills</h2>
-      <dl class="skills">
-        <div><dt>Atomistic simulation</dt><dd>Molecular dynamics, LAMMPS, GPUMD, DFT validation with Quantum ESPRESSO</dd></div>
-        <div><dt>ML potentials</dt><dd>NEP, DeepMD, MTP, SNAP; machine learning for materials modeling</dd></div>
-        <div><dt>Thermal transport</dt><dd>Green–Kubo method, thermal conductivity, phonon dispersion, spectral energy density, RDF analysis</dd></div>
-        <div><dt>CAD / FEA</dt><dd>Abaqus, SolidWorks, Fusion 360</dd></div>
-        <div><dt>Computational workflow</dt><dd>Linux/Ubuntu, Bash, Python, HPC clusters, Slurm job scheduling</dd></div>
-        <div><dt>Analysis</dt><dd>Python-based data analysis and plotting; composition- and temperature-dependent property analysis</dd></div>
-      </dl>
+      <div class="skill-grid">
+        <div class="skill"><h3>Atomistic simulation</h3><p>Molecular dynamics, LAMMPS, GPUMD, DFT validation with Quantum ESPRESSO</p></div>
+        <div class="skill"><h3>ML potentials</h3><p>NEP, DeepMD, MTP, SNAP; machine learning for materials modeling</p></div>
+        <div class="skill"><h3>Thermal transport</h3><p>Green–Kubo method, thermal conductivity, phonon dispersion, spectral energy density, RDF analysis</p></div>
+        <div class="skill"><h3>CAD / FEA</h3><p>Abaqus, SolidWorks, Fusion 360</p></div>
+        <div class="skill"><h3>Computational workflow</h3><p>Linux/Ubuntu, Bash, Python, HPC clusters, Slurm job scheduling</p></div>
+        <div class="skill"><h3>Analysis</h3><p>Python-based data analysis and plotting; composition- and temperature-dependent property analysis</p></div>
+      </div>
     </section>
 
-    <section id="education" class="wrap">
+    <section id="education" class="wrap section">
       <h2>Education</h2>
       <ul class="timeline">
-        <li><span class="when">2021 – June 2027 (expected)</span><strong>Ph.D., Mechanical Engineering</strong><br>Indian Institute of Technology Bombay</li>
-        <li><span class="when">2017 – 2019</span><strong>M.Tech., Mechanical System Design</strong><br>National Institute of Technology Srinagar</li>
-        <li><span class="when">2010 – 2014</span><strong>B.Tech., Mechanical Engineering</strong><br>Sri Lakshmi Ammal Engineering College (Anna University)</li>
+        <li><span class="when">2021 – June 2027 (expected)</span><strong>Ph.D., Mechanical Engineering</strong><span class="where">Indian Institute of Technology Bombay</span></li>
+        <li><span class="when">2017 – 2019</span><strong>M.Tech., Mechanical System Design</strong><span class="where">National Institute of Technology Srinagar</span></li>
+        <li><span class="when">2010 – 2014</span><strong>B.Tech., Mechanical Engineering</strong><span class="where">Sri Lakshmi Ammal Engineering College (Anna University)</span></li>
       </ul>
     </section>
 
-    <section id="contact" class="wrap">
-      <h2>Contact</h2>
-      <p>
-        <a href="mailto:214109001@iitb.ac.in">214109001@iitb.ac.in</a><br>
-        <a href="mailto:abhishek.4130.iitb@gmail.com">abhishek.4130.iitb@gmail.com</a><br>
-        <a href="https://scholar.google.com/citations?user=IqrP6YEAAAAJ" target="_blank" rel="noopener">Google Scholar profile</a>
-      </p>
+    <section id="contact" class="wrap section">
+      <div class="contact-card">
+        <h2>Get in touch</h2>
+        <p>Interested in collaboration or have a question about my work? Write to me.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:214109001@iitb.ac.in">214109001@iitb.ac.in</a>
+          <a class="btn" href="mailto:abhishek.4130.iitb@gmail.com">abhishek.4130.iitb@gmail.com</a>
+          <a class="btn ghost" href="https://scholar.google.com/citations?user=IqrP6YEAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
+        </div>
+      </div>
     </section>
   </main>
 
