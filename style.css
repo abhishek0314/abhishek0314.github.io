@@ -94,6 +94,8 @@ h3 { font-size: 1.1rem; margin: 0 0 .6rem; }
 .pub-authors { color: var(--muted); font-size: .95rem; }
 .pub-authors strong { color: var(--fg); }
 .pub-venue { font-size: .95rem; color: var(--muted); }
+.pub-group { font-family: var(--serif); font-size: 1.15rem; color: var(--accent-2); margin: 2rem 0 0; letter-spacing: .02em; }
+.more-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .more { font-weight: 600; text-decoration: none; }
 .more:hover { text-decoration: underline; }
 
