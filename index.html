@@ -8,9 +8,11 @@
   <meta property="og:title" content="Abhishek Kumar — Ph.D. Researcher, IIT Bombay">
   <meta property="og:description" content="Atomistic modeling, machine-learning interatomic potentials and thermal transport.">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="style.css?v=3">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -20,6 +22,7 @@
       <nav id="nav">
         <a href="#about">About</a>
         <a href="#research">Research</a>
+        <a href="#highlights">Highlights</a>
         <a href="#publications">Publications</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
@@ -30,6 +33,7 @@
 
   <main id="main">
     <section class="hero" id="top">
+      <div class="atoms" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       <div class="wrap hero-grid">
         <div>
           <p class="eyebrow">Ph.D. Researcher · Mechanical Engineering</p>
@@ -88,6 +92,76 @@
       </div>
     </section>
 
+    <section id="highlights" class="wrap section">
+      <h2>Highlights</h2>
+      <p class="section-sub">Neuroevolution potentials for (Bi<sub>1−x</sub>Sb<sub>x</sub>)<sub>2</sub>Te<sub>3</sub> thermoelectric alloys — <em>ACS Applied Energy Materials</em>, 2026 · <a href="https://doi.org/10.1021/acsaem.6c02796" target="_blank" rel="noopener">doi:10.1021/acsaem.6c02796</a></p>
+
+      <article class="hl reveal">
+        <figure class="shot">
+          <img src="images/abstract.jpg" width="1264" height="662" loading="lazy" alt="Workflow diagram: DFT data trains a neuroevolution potential (NEP), which drives molecular dynamics for thermal transport and elastic/tensile response of Bi–Sb–Te alloys.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Method</span>
+          <h3>From first principles to a fast, transferable potential</h3>
+          <p>A neuroevolution potential (NEP) was trained on DFT data for the full (Bi<sub>1−x</sub>Sb<sub>x</sub>)<sub>2</sub>Te<sub>3</sub> alloy series, then used for large-scale molecular dynamics of thermal transport and mechanical response in disordered systems.</p>
+          <ul class="chips">
+            <li><b data-count="2.25" data-dec="2">2.25</b><span>meV/atom<br>energy RMSE</span></li>
+            <li><b data-count="103.4" data-dec="1">103.4</b><span>meV/Å<br>force RMSE</span></li>
+            <li><b data-count="0.082" data-dec="3">0.082</b><span>GPa<br>stress RMSE</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl flip reveal">
+        <figure class="shot small">
+          <img src="images/phonon.jpg" width="716" height="535" loading="lazy" alt="Phonon dispersion of Bi2Te3 along Gamma-M-K-Gamma: NEP (blue) compared with DFT (red).">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Validation</span>
+          <h3>Reproduces DFT phonons and elastic constants</h3>
+          <p>The NEP phonon dispersion of Bi<sub>2</sub>Te<sub>3</sub> follows the DFT reference along Γ–M–K–Γ, and the independent elastic constants agree with DFT to within 0.6–12.5%. Lattice parameters and cohesive energies match to the reported precision.</p>
+          <ul class="chips">
+            <li><b data-count="45">45</b><span>phonon branches<br>compared</span></li>
+            <li><b>0.6–12.5%</b><span>elastic-constant<br>deviation from DFT</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl reveal">
+        <figure class="shot small">
+          <img src="images/conductivity.jpg" width="1608" height="1287" loading="lazy" alt="Lattice thermal conductivity versus Sb content in (Bi1-xSbx)2Te3 from NEMD, compared with experiments and the Klemens alloy-scattering model; a U-shaped curve with a minimum near 45 percent Sb.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Thermal transport</span>
+          <h3>Alloy disorder suppresses lattice thermal conductivity</h3>
+          <p>Non-equilibrium MD gives a U-shaped dependence on Sb content, well described by a Klemens-type alloy-scattering model and close to experimental trends. The cross-plane direction is far more sensitive to disorder than the in-plane direction.</p>
+          <ul class="chips">
+            <li><b data-count="0.47" data-dec="2">0.47</b><span>W m⁻¹K⁻¹<br>bulk-average minimum</span></li>
+            <li><b data-count="0.19" data-dec="2">0.19</b><span>W m⁻¹K⁻¹<br>cross-plane minimum</span></li>
+            <li><b data-count="45" data-prefix="≈">≈45</b><span>% Sb at<br>the minimum</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="hl flip reveal">
+        <figure class="shot">
+          <img src="images/anisotropy.jpg" width="2615" height="1172" loading="lazy" alt="Three-dimensional directional Young's modulus surfaces of Bi2Te3 and a 60 percent Sb alloy, showing strong anisotropy with a soft c axis.">
+        </figure>
+        <div class="hl-text">
+          <span class="tag">Mechanics</span>
+          <h3>Strong, composition-dependent mechanical anisotropy</h3>
+          <p>MD tensile simulations show a factor-of-two anisotropy in Young's modulus between in-plane and cross-plane loading across the whole composition range. The alloys are more elastically anisotropic than either end-member, and develop auxetic (negative Poisson's ratio) directions.</p>
+          <ul class="chips">
+            <li><b>2.0–2.4×</b><span>in-plane / cross-plane<br>Young's modulus</span></li>
+            <li><b data-count="4.75" data-dec="2">4.75</b><span>peak elastic anisotropy<br>(80% Sb)</span></li>
+            <li><b data-count="-0.158" data-dec="3">−0.158</b><span>minimum Poisson's<br>ratio (60% Sb)</span></li>
+          </ul>
+        </div>
+      </article>
+
+      <p class="credit">Figures adapted from A. Kushwaha, A. Kumar, A. Singh, <em>ACS Appl. Energy Mater.</em> (2026), <a href="https://doi.org/10.1021/acsaem.6c02796" target="_blank" rel="noopener">doi:10.1021/acsaem.6c02796</a>. Click a figure to enlarge.</p>
+    </section>
+
     <section id="publications" class="wrap section">
       <h2>Publications</h2>
       <h3 class="pub-group">Ph.D. — IIT Bombay</h3>
@@ -97,7 +171,7 @@
           <div>
             <p class="pub-title">Atomistic Study of Alloying Effects in (Bi<sub>1−x</sub>Sb<sub>x</sub>)<sub>2</sub>Te<sub>3</sub> Thermoelectric Materials Using Neuroevolution Potentials</p>
             <p class="pub-authors">A. Kushwaha, <strong>A. Kumar</strong>, A. Singh</p>
-            <p class="pub-venue"><em>ACS Applied Energy Materials</em></p>
+            <p class="pub-venue"><em>ACS Applied Energy Materials</em> (2026) · <a href="https://doi.org/10.1021/acsaem.6c02796" target="_blank" rel="noopener">doi:10.1021/acsaem.6c02796</a></p>
           </div>
         </li>
         <li>
@@ -179,6 +253,65 @@
   <footer class="site-footer">
     <div class="wrap">© <span id="yr">2026</span> Abhishek Kumar · Department of Mechanical Engineering, IIT Bombay</div>
   </footer>
-  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged figure" hidden><button class="lb-close" aria-label="Close">×</button><img alt=""></div>
+  <script>
+  (function () {
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Scroll progress bar + active nav link
+    var bar = document.getElementById('progress');
+    var links = [].slice.call(document.querySelectorAll('#nav a[href^="#"]'));
+    var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+    function onScroll() {
+      var h = document.documentElement;
+      bar.style.transform = 'scaleX(' + (h.scrollTop / (h.scrollHeight - h.clientHeight || 1)) + ')';
+      var y = h.scrollTop + 120, cur = -1;
+      secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; });
+      links.forEach(function (a, i) { a.classList.toggle('active', i === cur); });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    // Count-up numbers
+    function countUp(el) {
+      var to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0), pre = el.dataset.prefix || '';
+      if (reduce) return;
+      var t0 = null, dur = 1400;
+      function step(t) {
+        if (!t0) t0 = t;
+        var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = pre + (to * e).toFixed(dec).replace('-', '−');
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+
+    // Reveal on scroll
+    var items = [].slice.call(document.querySelectorAll('.reveal, .card, .skill, .pubs li, .timeline li, .contact-card'));
+    items.forEach(function (el) { el.classList.add('reveal'); });
+    if ('IntersectionObserver' in window && !reduce) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          e.target.classList.add('in');
+          [].forEach.call(e.target.querySelectorAll('[data-count]'), countUp);
+          io.unobserve(e.target);
+        });
+      }, { threshold: 0.18 });
+      items.forEach(function (el, i) { el.style.transitionDelay = (i % 3) * 80 + 'ms'; io.observe(el); });
+    } else {
+      items.forEach(function (el) { el.classList.add('in'); });
+    }
+
+    // Lightbox
+    var lb = document.getElementById('lightbox'), lbImg = lb.querySelector('img');
+    function close() { lb.hidden = true; document.body.style.overflow = ''; }
+    [].forEach.call(document.querySelectorAll('.shot img'), function (img) {
+      img.addEventListener('click', function () { lbImg.src = img.src; lbImg.alt = img.alt; lb.hidden = false; document.body.style.overflow = 'hidden'; });
+    });
+    lb.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  })();
+  </script>
 </body>
 </html>
